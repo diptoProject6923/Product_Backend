@@ -1,0 +1,28 @@
+# Java
+*.class
+*.log
+
+# Maven
+/target/
+/pom.xml.tag
+/pom.xml.releaseBackup
+/pom.xml.versionsBackup
+/*.war
+/*.jar
+
+# Gradle
+/.gradle/
+/build/
+
+# IntelliJ
+/.idea/
+/*.iml
+
+# Eclipse
+/.settings/
+/*.classpath
+/*.project
+
+# OS
+.DS_Store
+Thumbs.db
